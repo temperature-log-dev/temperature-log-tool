@@ -1,0 +1,5 @@
+ *.exe
+ *.o
+ *.db
+ data.csv
+ design_notes.md
